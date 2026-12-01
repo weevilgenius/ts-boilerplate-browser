@@ -9,6 +9,7 @@ peerDependencyRules:
   allowedVersions:
     "@lit-labs/ssr>@types/node": ">=20"
 lockfile:
+  format: v13
   includeResolutionSettings: true
 skills:
   dirs:
