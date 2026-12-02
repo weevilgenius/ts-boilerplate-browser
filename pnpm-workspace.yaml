@@ -1,8 +1,12 @@
 overrides:
-  minimatch: ">=11.0.1"
+  unused: warn
+  rules:
+    minimatch: ">=11.0.1"
 permissions:
-  esbuild:
-    build: true
+  unused: warn
+  rules:
+    esbuild:
+      build: true
 autoDedupe: true
 saveTypes: true
 lockfile:
