@@ -13,6 +13,3 @@ saveTypes: true
 lockfile:
   format: v9
   includeResolutionSettings: true
-skills:
-  dirs:
-    - .agents/skills
